@@ -21,19 +21,19 @@ best_spawn:
   - x: 12
   - y: 100
   - z: -89
-  // Notice how you don't have to specify pitch or yaw
+  # Notice how you don't have to specify pitch or yaw
 evil_spawn:
   - x: 40
   - y: 12
   - z: 16
   - pitch: 100
   - yaw: 100
-  // Search radius and height have the default values here
+  # Search radius and height have the default values here
 estimated_spawn:
   - x: -58
   - y: 89
   - z: 198
-  // Tell the plugin to search really hard for a spawn loccation
+  # Tell the plugin to search really hard for a spawn loccation
   - height: 100
   - radius: 30
 ````
